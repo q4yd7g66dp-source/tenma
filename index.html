@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2a6592">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Kalkulator Gaji">
+<link rel="apple-touch-icon" href="icon-192.png">
+  <title>Kalkulator Penghasilan</title>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="shortcut icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Kalkulator Penghasilan</h1>
+
+    <h2 id="bulanSebelumnya"></h2>
+    <div class="calendar" id="calendarPrev"></div>
+
+    <h2 id="bulanSekarang"></h2>
+    <div class="calendar" id="calendarNow"></div>
+
+    <div class="info" id="infoHariKerja">
+      Klik 1x : hari biasa, klik 2x : Lembur Libur nasional, klik 3x : Reset
+    </div>
+
+    <label for="gajiHarian">Gaji Harian</label>
+    <input type="number" id="gajiHarian" value="110800">
+
+ <label for="bonusPremi">Bonus Premi Kehadiran</label>
+<input type="number" id="bonusPremi" placeholder="Masukkan premi">
+
+<label for="bonusLain">Bonus Lainnya</label>
+<input type="number" id="bonusLain" placeholder="Masukkan bonus lainnya">
+
+    <button id="btnHitung">Hitung Penghasilan</button>
+
+    <div class="result" id="hasil"></div>
+  </div>
+
+    <div class="estimasi" id="pesanEstimasi"></div>
+
+  <footer>© 2026 Kalkulator Pabrik Karung by Bill </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
