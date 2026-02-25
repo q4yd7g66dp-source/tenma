@@ -104,6 +104,15 @@ button:hover {
   background-color: #1f4a6b;
 }
 
+.btn-reset {
+  background-color: #9e9e9e;
+  margin-top: 10px;
+}
+
+.btn-reset:hover {
+  background-color: #757575;
+}
+
 .result {
   margin-top: 20px;
   text-align: center;
@@ -124,4 +133,38 @@ footer {
   font-size: 0.8em;
   margin-top: 25px;
   color: #777;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  background: #fff;
+  margin: 20% auto;
+  padding: 20px;
+  width: 85%;
+  max-width: 350px;
+  border-radius: 10px;
+  text-align: center;
+  animation: fadeIn 0.3s ease;
+}
+
+.close {
+  float: right;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from { transform: translateY(-10px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
 }

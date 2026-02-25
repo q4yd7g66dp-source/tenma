@@ -154,10 +154,34 @@ function hitungGaji() {
     bonusLain;
 
   hasilEl.textContent =
-    `Total Penghasilan: Rp ${total.toLocaleString('id-ID')}`;
+    `Estimasi total Penghasilan: Rp ${total.toLocaleString('id-ID')}`;
+  pesanEstimasiEl.textContent =
+  "Hitungan bersifat estimasi hitungan belum termasuk potongan. Tidak 100% akurat";
+
+  const modal = document.getElementById("modalGaji");
+const modalHasil = document.getElementById("modalHasil");
+
+modalHasil.textContent =
+  `Total Penghasilan: Rp ${total.toLocaleString('id-ID')}`;
+
+modal.style.display = "block";
+
 }
 
   document.getElementById("btnHitung").addEventListener("click", hitungGaji);
+
+const modal = document.getElementById("modalGaji");
+const closeModal = document.getElementById("closeModal");
+
+closeModal.addEventListener("click", function() {
+  modal.style.display = "none";
+});
+
+window.addEventListener("click", function(e) {
+  if (e.target === modal) {
+    modal.style.display = "none";
+  }
+});
 
   // Generate kalender
   buatKalender(prevYear, prevMonth, daysInPrev, calendarPrevEl);
